@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/mason/OneDrive/School/ENGG1410/ENGG1410LABS/john",
-      "program": "c:/Users/mason/OneDrive/School/ENGG1410/ENGG1410LABS/john/build/Debug/outDebug",
+      "cwd": "c:/Users/mason/OneDrive/School/ENGG1410/ENGG1410LABS/Lab5",
+      "program": "c:/Users/mason/OneDrive/School/ENGG1410/ENGG1410LABS/Lab5/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
